@@ -4,7 +4,7 @@
   "version": "1.0.14",
   "name": "Repositories Dashboard Widget",
   "description": "Lists Azure Repos repositories on an Azure DevOps dashboard.",
-  "publisher": "rineshgk",
+  "publisher": "YourPublisherId",
   "public": false,
   "categories": [
     "Azure Repos"
